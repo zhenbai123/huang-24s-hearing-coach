@@ -1,4 +1,6 @@
 interface:
+  icon_small: "./assets/jensen-huang.png"
+  icon_large: "./assets/jensen-huang.png"
   display_name: "黄仁勋24秒听证会｜高压沟通实战教练"
   short_description: "拆解尖锐质询与客户压价，起草两版短回应，通过三轮追问练习临场表达"
   default_prompt: "用 $huang-24s-hearing-coach 帮我准备一次高压问答，先问我对方的原话和已经确认的事实。"

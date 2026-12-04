@@ -1,5 +1,7 @@
 # 黄仁勋24秒听证会｜高压沟通实战教练
 
+<img src="assets/jensen-huang.png" width="112" height="112" alt="黄仁勋头像">
+
 一个中文 Codex Skill。把记者、客户或上司最难回答的那句话交给它，你可以带走一段能当场说出口的回应，也可以和它交换角色，亲自试试被连续追问三轮之后，还能不能把话说清楚。
 
 ## 黄仁勋的那 24 秒，值得练什么？
@@ -107,3 +109,5 @@
 ```sh
 git clone https://github.com/zhenbai123/huang-24s-hearing-coach.git ~/.codex/skills/huang-24s-hearing-coach
 ```
+
+头像摄影：總統府，2023 年 11 月 9 日。项目使用裁切并缩放的版本。[原照片与来源](https://commons.wikimedia.org/wiki/File:Jensen_Huang_20231109_%28cropped2%29.jpg) · [CC BY 2.0 许可](https://creativecommons.org/licenses/by/2.0/)
