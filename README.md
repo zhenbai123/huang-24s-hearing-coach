@@ -1,5 +1,7 @@
 # 黄仁勋24秒听证会｜高压沟通实战教练
 
+**简体中文** · [English](./README.en.md)
+
 <img src="assets/jensen-huang.png" width="112" height="112" alt="黄仁勋头像">
 
 一个中文 Codex Skill。把记者、客户或上司最难回答的那句话交给它，你可以带走一段能当场说出口的回应，也可以和它交换角色，亲自试试被连续追问三轮之后，还能不能把话说清楚。
